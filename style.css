@@ -376,80 +376,21 @@ color: #B80000;
     min-width: 0;
     max-width: 450px;
     margin-left: 10px;
-     margin-top: -10px;
-    padding-top: 0;
-    margin-bottom: 0px;
+    margin-top: 0;
 }
 
-/* SLIDESHOW */
+/* PORTRÆTBILLEDE */
 
-.slideshow {
+.portraet-billede {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid black;
+    box-sizing: border-box;
     position: relative;
-    width: 100%;
-    margin-left: 0;
-    margin-top: -50px;
-    border: none;
-    background: none;
+    top: 7px;
 }
 
-.slideshow input {
-    display: none;
-}
-
-.slides {
-    width: 100%;
-}
-
-.billede {
-    display: none;
-    position: relative;
-    width: 100%;
-    height: 450px;
-    justify-content: center;
-    align-items: center;
-}
-
-.billede img {
-    width: 100%;
-    height: 320px;
-    object-fit: cover;
-      user-select: none;
-    -webkit-user-select: none;
-    -webkit-user-drag: none;
-}
-
-/* VISNING AF BILLEDER */
-
-#slide1:checked ~ .slides .billede1,
-#slide2:checked ~ .slides .billede2,
-#slide3:checked ~ .slides .billede3,
-#slide4:checked ~ .slides .billede4 {
-    display: flex;
-}
-
-/* PILENE */
-
-.billede label {
-    position: absolute;
-    top: 225px;
-    transform: translateY(-50%);
-    cursor: pointer;
-    font-size: 25px;
-    color: #F3F2E9;
-    padding: 10px;
-}
-
-.venstre {
-    left: 5px;
-}
-
-.hoejre {
-    right: 5px;
-}
-.portraet-sektion > .boks-overskrift {
-    position: relative;
-    top: 8px;
-}
 
 .side-footer {
     display: block;
@@ -852,6 +793,20 @@ hr {
     left: 10%;
 }
 
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.side-footer {
+    margin-top: auto;
+    padding-top: 30px;
+    padding-right: 3%;
+    padding-bottom: 30px;
+}
+
+
 
 /* =================================
    FORSIDEN – IPAD
@@ -963,26 +918,15 @@ hr {
     grid-row: 1 / 3;
     max-width: 100%;
     min-width: 0;
-    margin: -10px 0 0 0;
+    margin: 0;
     height: auto;
 }
 
-/* SLIDESHOW */
+/* PORTRÆTBILLEDE */
 
-.om-mig-boks .slideshow {
+.om-mig-boks .portraet-billede {
     width: 100%;
-    margin-top: -25px;
-}
-
-.om-mig-boks .billede {
-    width: 100%;
-    height: clamp(230px, 44vw, 450px);
-}
-
-.om-mig-boks .billede img {
-    width: 100%;
-    height: clamp(180px, 32vw, 320px);
-    object-fit: cover;
+    height: auto;
 }
 
 /* TEKST */
@@ -1138,11 +1082,11 @@ hr {
 
 .kontakt .kontakt-bobler {
     position: absolute;
-    width: clamp(90px, 15vw, 150px);
-    margin-top: 200px;
-    margin-left: 0;
-    left: 50%;
-    transform: translateX(-50%);
+    width: 15%;
+    top: 65%;
+    left: 42.5%;
+    margin: 0;
+    transform: none;
 }
 .kontakt .side-footer {
     position: absolute;
@@ -1493,6 +1437,7 @@ body img.ommig-bobler {
     width: 26%;
     max-width: 100px;
     height: auto;
+        margin-top: 100px;
 }
 
 }
