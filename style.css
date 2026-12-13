@@ -131,36 +131,35 @@ hr {
     
 }
 
-h1{
-    font-family: Helvetica Neue;
+.forside h1 {
+    font-family: 'Helvetica Neue';
     font-weight: 200;
     font-size: 70px;
     margin-left: 200px;
     margin-top: 70px;
-     transition:0.3s;
-}
-h1:hover {
-font-size: 90px;
-
+    transition: 0.3s;
 }
 
+.forside h1:hover {
+    font-size: 90px;
+}
 
 
 
-h2 {
+
+.forside h2 {
     position: absolute;
-    font-family: Helvetica Neue;
+    font-family: 'Helvetica Neue';
     font-weight: 200;
     font-size: 30px;
     writing-mode: vertical-rl;
     left: 1150px;
     top: 450px;
-    
 }
 
-h3{
+.forside h3 {
     position: absolute;
-    font-family: Helvetica Neue;
+    font-family: 'Helvetica Neue';
     font-weight: 500;
     font-size: 30px;
     writing-mode: vertical-rl;
@@ -185,7 +184,7 @@ color: #B80000;
      
 }
 .portfolio-info p {
-    font-family: DM sans, sans-serif;
+    font-family: 'DM Sans', sans-serif;
     font-size: 10px;
     margin: 3px 0;
     letter-spacing: 1px;
@@ -231,7 +230,7 @@ color: #B80000;
 }
 
 .side-underskrift {
-    font-family: Helvetica Neue;
+    font-family: 'Helvetica Neue';
     font-weight: 200;
     font-size: 30px;
     color: black;
@@ -532,37 +531,26 @@ color: #B80000;
     margin-top: 60px;
 }
 
-
-}
-.projekt-card {
-    border: 3px solid black;
-    padding: 12px;
-     border-radius: 12px;
-     width: fit-content;
-     overflow: hidden;
-
-}
-
-.projekt-card a {
+.projekt-element a {
      display: block;
     overflow: hidden;
     border: none;
     padding: 6px;
     
 }
-.projekt-card .boks-overskrift {
+.projekt-element .boks-overskrift {
     display: block;
     margin: -12px 0 10px 0;
     padding: 20px 0px;
     border-bottom: 1px solid black;
 }
 
-.projekt-card a:hover img {
+.projekt-element a:hover img {
     transform: scale(1.04);
 }
 
 .laes-mere {
-    font-family:  Helvetica Neue;
+   font-family: 'Helvetica Neue';
     font-weight: 300;
     display: block;
     text-decoration: none;
@@ -588,7 +576,7 @@ color: #B80000;
 /* MOVINGART SIDEN*/
 
 
-.projekt-beskrivelse h7{
+.projekt-beskrivelse h3{
 font-family: 'Special Gothic', sans-serif;
 font-weight: 700;
 color: #B80000;
@@ -801,18 +789,82 @@ hr {
 
 
 
-
 @media screen and (min-width: 601px) and (max-width: 1024px) {
+
+/* =================================
+   FÆLLES HEADER – IPAD
+================================= */
+
+header {
+    padding: 0 8%;
+    justify-content: space-between;
+    gap: clamp(10px, 3vw, 30px);
+}
+
+.logo img {
+    left: 3%;
+    width: clamp(30px, 4.5vw, 45px);
+}
+
+li a {
+    font-size: clamp(18px, 3.2vw, 32px);
+    position: relative;
+    right: -2.5vw;
+}
+
+nav li a:hover,
+nav li a.active {
+    font-size: clamp(25px, 4.4vw, 45px);
+}
+
+hr {
+    margin-top: 60px;
+}
+
+.line-1 {
+    left: 4%;
+}
+
+.line-2 {
+    left: 5.5%;
+}
+
+
+/* FÆLLES OVERSKRIFTER */
+
+.side-overskrifter {
+    margin-left: 10%;
+    margin-right: 5%;
+}
+
+.side-overskrift {
+    font-size: clamp(32px, 5.5vw, 55px);
+}
+
+.side-underskrift {
+    font-size: clamp(15px, 2.3vw, 23px);
+}
+
+.tilbage-knap {
+    margin-left: 0;
+    top: auto;
+    bottom: 20px;
+    left: 10%;
+}
+
 
 /* =================================
    FORSIDEN – IPAD
 ================================= */
 
 /* HOVEDOVERSKRIFT */
+
 .forside h1 {
     font-size: 5.5vw;
-    margin-left: 12%;
-    margin-top: 80px;
+    margin-left: 0;
+    margin-right: 30%;
+    margin-top: clamp(50px, 8vw, 80px);
+    text-align: right;
 }
 
 .forside h1:hover {
@@ -820,71 +872,74 @@ hr {
 }
 
 /* VERTIKALE OVERSKRIFTER */
+
 .forside h2 {
     left: auto;
     right: 12%;
-    top: 350px;
-    font-size: 24px;
+    top: 34vh;
+    font-size: clamp(18px, 2.4vw, 24px);
 }
 
 .forside h3 {
     left: auto;
     right: 17%;
-    top: 390px;
-    font-size: 24px;
+    top: calc(34vh + 40px);
+    font-size: clamp(18px, 2.4vw, 24px);
 }
 
 /* TEKST UNDER OVERSKRIFT */
+
 .forside > p {
-    margin-left: 143px;
-    font-size: 14px;
+    margin-left: 0;
+    margin-right: 30%;
+    font-size: clamp(11px, 1.4vw, 14px);
+    text-align: right;
 }
 
 /* BOBLER */
+
 .forside .bobler {
-    width: 250px;
-    left: 270px;
-    bottom: 200px;
+    width: 25%;
+    max-width: 250px;
+    left: 27%;
+    bottom: 20vh;
 }
 
 /* PORTFOLIO INFO */
+
 .forside .portfolio-info {
     right: 5%;
     bottom: 30px;
 }
 
 /* STREGKODE */
+
 .forside .stregkode {
     left: 12%;
-    top: 960px;
-    width: 120px;
+    top: auto;
+    bottom: 30px;
+    width: clamp(80px, 12vw, 120px);
 }
 
-}
 
-
-
-
-
-/* OM MIG – IPAD */
-
-@media screen and (min-width: 601px) and (max-width: 1024px) {
-
-
-/* OM MIG – IPAD */
+/* =================================
+   OM MIG – IPAD
+================================= */
 
 .om-mig-boks {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    column-gap: 50px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: clamp(20px, 5vw, 50px);
     row-gap: 25px;
+    width: auto;
     margin-top: 40px;
-    margin-left: 100px;
-    margin-right: 60px;
+    margin-left: 10%;
+    margin-right: 6%;
     align-items: start;
 }
 
 /* STEP 1 */
+
 .om-mig-boks > div:nth-child(1) {
     grid-column: 1;
     grid-row: 1;
@@ -893,6 +948,7 @@ hr {
 }
 
 /* STEP 2 */
+
 .om-mig-boks > div:nth-child(2) {
     grid-column: 1;
     grid-row: 2;
@@ -901,16 +957,36 @@ hr {
 }
 
 /* STEP 3 */
+
 .om-mig-boks .portraet-sektion {
     grid-column: 2;
     grid-row: 1 / 3;
     max-width: 100%;
+    min-width: 0;
     margin: -10px 0 0 0;
     height: auto;
-    
+}
+
+/* SLIDESHOW */
+
+.om-mig-boks .slideshow {
+    width: 100%;
+    margin-top: -25px;
+}
+
+.om-mig-boks .billede {
+    width: 100%;
+    height: clamp(230px, 44vw, 450px);
+}
+
+.om-mig-boks .billede img {
+    width: 100%;
+    height: clamp(180px, 32vw, 320px);
+    object-fit: cover;
 }
 
 /* TEKST */
+
 .om-mig-boks .boks-overskrift {
     font-size: 16px;
 }
@@ -920,65 +996,64 @@ hr {
     line-height: 1.5;
 }
 
-.side-overskrifter {
-    margin-left: 100px;
-
-}
-
-.ommig-bobler{
-    width: 150px;
+.ommig-bobler {
+    width: clamp(90px, 15vw, 150px);
 }
 
 
+/* =================================
+   PROJEKTSIDE – IPAD
+================================= */
 
+.projekter-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: auto;
+    margin-left: 10%;
+    margin-right: 5%;
+    margin-top: 30px;
+    column-gap: clamp(20px, 6vw, 60px);
 }
 
+.projekter-container .projekt-element {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
 
-
-/* PROJEKTSIDE IPAD*/
-
-@media screen and (min-width: 601px) and (max-width: 1024px) {
-
-    .projekter-container {
-        grid-template-columns: repeat(2, 1fr);
-        margin-left: 100px;
-         column-gap: 60px;
-         margin-right: 50px;
-         margin-top: 30px;
-
-        
-    }
-
-    .projekter-container .projekt-card:first-child {
+.projekter-container .projekt-element:first-child {
     margin-top: 26px;
 }
 
-.projekter-container .projekt-card:nth-child(2) {
+.projekter-container .projekt-element:nth-child(2) {
     margin-top: 26px;
 }
-.projekter-bobler{
-    width: 150px;
+
+.projekter-bobler {
+    width: clamp(90px, 15vw, 150px);
 }
 
-}
 
-
-/* KOMPETENCESIDE IPAD */
-
-@media screen and (min-width: 601px) and (max-width: 1024px) {
+/* =================================
+   KOMPETENCESIDE – IPAD
+================================= */
 
 .kompetencer .kompetencer-container {
-    margin-left: 100px;
-    gap: 35px;
+    display: flex;
+    width: auto;
+    margin-left: 10%;
+    margin-right: 6%;
+    gap: clamp(15px, 3.5vw, 35px);
 }
 
 .kompetencer .kompetence {
-    width: 190px;
-    flex-shrink: 0;
+    flex: 1;
+    width: auto;
+    min-width: 0;
 }
 
 .kompetencer .kompetence p:first-child {
-    font-size: 16px;
+    font-size: clamp(13px, 1.6vw, 16px);
+    overflow-wrap: anywhere;
 }
 
 .kompetencer .kompetence p:last-child {
@@ -986,64 +1061,70 @@ hr {
 }
 
 .kompetencer .kompetencer-bobler {
-    width: 150px;
+    width: clamp(90px, 15vw, 150px);
 }
 
 .side-overskrifter2 {
-    margin-left: 100px;
-    margin-top: 120px;
+    margin-left: 10%;
+    margin-top: clamp(70px, 12vw, 120px);
 }
+
+/* PROGRAMMER */
 
 .kompetencer .programmer {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 50px 20px;
-    margin: 40px 100px 0 100px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: clamp(25px, 5vw, 50px) 2vw;
+    width: auto;
+    margin: 40px 10% 0 10%;
     justify-items: center;
 }
 
 .kompetencer .program {
     width: 100%;
+    min-width: 0;
 }
 
 .kompetencer .program img {
-    width: 55px;
-    height: 55px;
+    width: clamp(35px, 5.5vw, 55px);
+    height: clamp(35px, 5.5vw, 55px);
 }
 
 .kompetencer .program p {
-    font-size: 13px;
+    font-size: clamp(11px, 1.3vw, 13px);
     margin-top: 12px;
+    overflow-wrap: anywhere;
 }
 
-}
 
-
-@media screen and (min-width: 601px) and (max-width: 1024px) {
-
-/* KONTAKTSIDE – IPAD */
+/* =================================
+   KONTAKTSIDE – IPAD
+================================= */
 
 .kontakt .side-overskrifter {
-    margin-left: 100px;
+    margin-left: 10%;
 }
 
 .kontakt .side-overskrift {
-    font-size: 50px;
+    font-size: clamp(30px, 5vw, 50px);
 }
 
 .kontakt .side-underskrift {
-    font-size: 21px;
+    font-size: clamp(15px, 2.1vw, 21px);
 }
 
 .kontakt .kontaktoplysninger-container {
-    margin-left: 100px;
+    width: auto;
+    margin-left: 10%;
+    margin-right: 5%;
     margin-top: 40px;
-    gap: 25px;
+    gap: clamp(15px, 2.5vw, 25px);
 }
 
 .kontakt .kontaktoplysninger {
-    width: 200px;
-    
+    width: 100%;
+    max-width: 200px;
+    min-width: 0;
 }
 
 .kontakt .kontaktoplysninger p:first-child {
@@ -1057,34 +1138,35 @@ hr {
 
 .kontakt .kontakt-bobler {
     position: absolute;
-    width: 150px;
-    margin-top: 130px;
-    margin-left: 310px;
+    width: clamp(90px, 15vw, 150px);
+    margin-top: 200px;
+    margin-left: 0;
+    left: 50%;
+    transform: translateX(-50%);
 }
-
 .kontakt .side-footer {
-    margin-top: 400px;
+    position: absolute;
+    bottom: 10px;
+    right: 3%;
+    margin-top: 0;
 }
 
-}
 
+/* =================================
+   FÆLLES PROJEKTSIDER – IPAD
+================================= */
 
-
-
-
-@media screen and (min-width: 601px) and (max-width: 1024px) {
-/* MOVING ART – IPAD */
-
-.projekt-beskrivelse { /* den overordnede container med de 3 steps*/
+.projekt-beskrivelse {
     display: flex;
     flex-direction: column;
-    width: 600px;
-    margin-left: 100px;
+    width: 80%;
+    max-width: 600px;
+    margin-left: 10%;
     margin-top: 30px;
     gap: 5px;
 }
 
-.projekt-beskrivelse h7 { /* overskrifterne til hver step*/
+.projekt-beskrivelse h3 {
     font-size: 17px;
     margin-top: 30px;
     margin-bottom: 10px;
@@ -1094,49 +1176,53 @@ hr {
 .step-2,
 .step-3 {
     width: 100%;
+    min-width: 0;
 }
 
 .step-2 {
     margin-top: 0;
 }
 
-.step-3 video {
-    width: 100%;
+.projekt-beskrivelse .step-3 img {
+    max-width: 100%;
     height: auto;
 }
 
+
+/* =================================
+   MOVING ART – IPAD
+================================= */
+
+.step-3 video {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
 }
 
 
-
-
-
-
-@media screen and (min-width: 601px) and (max-width: 1024px) {
-
-/* SELVPORTRÆT – IPAD */
+/* =================================
+   SELVPORTRÆT – IPAD
+================================= */
 
 .selvportræt .step-2 {
     margin-top: 0;
 }
 
 .selvportræt .step-3 img {
-    width: 450px;
+    width: 100%;
+    max-width: 450px;
     height: auto;
 }
+
 .projekt-beskrivelse.selvportræt {
     margin-top: 30px;
     gap: 5px;
 }
 
-}
 
-
-
-
-@media screen and (min-width: 601px) and (max-width: 1024px) {
-
-/* VEJLEDNINGSSKILT */
+/* =================================
+   VEJLEDNINGSSKILT – IPAD
+================================= */
 
 .vejedningsskilt {
     display: flex;
@@ -1151,16 +1237,15 @@ hr {
 }
 
 .vejedningsskilt .step-3 .vejlednings-billede {
-    width: 450px;
+    width: 100%;
+    max-width: 450px;
     height: auto;
 }
-}
 
 
-
-
-@media screen and (min-width: 601px) and (max-width: 1024px) {
-/* TIL OG FRA KORT */
+/* =================================
+   TIL OG FRA KORT – IPAD
+================================= */
 
 .tilogfrakort {
     display: flex;
@@ -1173,13 +1258,11 @@ hr {
 .tilogfrakort .step-3 {
     margin-top: 0;
 }
-}
 
 
-
-@media screen and (min-width: 601px) and (max-width: 1024px) {
-
-/* BANDLOGO */
+/* =================================
+   BANDLOGO – IPAD
+================================= */
 
 .logotilband {
     display: flex;
@@ -1192,12 +1275,11 @@ hr {
 .logotilband .step-3 {
     margin-top: 0;
 }
-}
 
 
-
-@media screen and (min-width: 601px) and (max-width: 1024px) {
-/* PORTFOLIOLOGO */
+/* =================================
+   PORTFOLIOLOGO – IPAD
+================================= */
 
 .logotilportfolio {
     display: flex;
@@ -1210,6 +1292,7 @@ hr {
 .logotilportfolio .step-3 {
     margin-top: 0;
 }
+
 }
 
 
@@ -1427,7 +1510,7 @@ body img.ommig-bobler {
     margin-top: 40px;
 }
 
-.projekt-card {
+.projekt-element {
     width: 100%;
     box-sizing: border-box;
 }
@@ -1580,7 +1663,7 @@ body img.kontakt-bobler {
     margin-top: 7px;
 }
 
-.projekt-beskrivelse h7 {
+.projekt-beskrivelse h3 {
     margin-top: 60px;
     margin-bottom: 20px;
 }
