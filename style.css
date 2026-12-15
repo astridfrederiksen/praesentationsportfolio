@@ -1396,7 +1396,7 @@ header {
 
 /* NAVIGATION */
 li a {
-    font-size: clamp(20px, 6.4vw, 25px);
+    font-size: clamp(18px, 5.5vw, 22px);
 }
 
 nav {
@@ -1405,7 +1405,7 @@ nav {
 
 li a:hover,
 li a.active {
-    font-size: clamp(28px, 9vw, 35px);
+    font-size: clamp(24px, 7vw, 28px);
 }
 
 /* VANDRET LINJE */
@@ -1433,7 +1433,7 @@ hr {
 }
 
 .side-overskrift {
-    font-size: clamp(28px, 9vw, 35px);
+    font-size: clamp(22px, 7vw, 28px);
 }
 
 .side-underskrift {
@@ -1787,9 +1787,7 @@ body img.kontakt-bobler {
     height: auto;
 }
 
-.vejlednings-overskrifter .side-overskrift {
-    font-size: clamp(24px, 8vw, 31px);
-}
+
 
 }
 
