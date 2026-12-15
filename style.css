@@ -1,3 +1,27 @@
+/* SKRIFTTYPER */
+
+@font-face {
+    font-family: "Special Gothic Expanded One";
+    src: url("fonts/special-gothic-expanded-one.ttf") format("truetype");
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Special Gothic";
+    src: url("fonts/special-gothic.ttf") format("truetype");
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "DM Sans";
+    src: url("fonts/dm-sans.ttf") format("truetype");
+    font-weight: 100 1000;
+    font-display: swap;
+        
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -15,6 +39,8 @@ header {
     padding: 0 200px;
     background-color: #F3F2E9;
 }
+
+
 
 footer {
     display: flex;
@@ -95,6 +121,9 @@ li a:hover {
 li a.active {
     font-size: 70px;
 }
+
+
+
 hr {
     border: none;
     border-top: 2px solid black;
@@ -144,6 +173,10 @@ hr {
     font-size: 90px;
 }
 
+.forside h1 a {
+    color: inherit;
+    text-decoration: none;
+}
 
 
 
@@ -197,20 +230,16 @@ color: #B80000;
     position: absolute;
     left: 800px;
     bottom: 70px;
-     transition:0.3s;
-}
-.bobler:hover {
-    width: 250px;
-    height:auto ;
+    
 }
 
+
 .stregkode {
-   width: 150px;
+    width: 150px;
     height: auto;
     position: absolute;
-    top: 765px;
+    bottom: 40px;
     left: 200px;
-    
 }
  
 /*Komepetnce siden*/
@@ -286,15 +315,14 @@ color: #B80000;
 .programmer {
     display: flex;
     flex-direction: row;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: flex-start;
     gap: 130px;
-   margin-top: 40px;
-   margin-right: 100px;
-   margin-left: 200px;
-   margin-bottom: 0px;
+    margin-top: 40px;
+    margin-right: 100px;
+    margin-left: 200px;
+    margin-bottom: 0px;
 }
-
 .program {
     display: flex;
     flex-direction: column;
@@ -400,6 +428,8 @@ color: #B80000;
     margin-top: 40px;
     padding-right: 70px;
     padding-bottom: 30px;
+    position: relative;
+z-index: 100;
 }
 
 .side-footer p {
@@ -451,6 +481,17 @@ color: #B80000;
     color: black;
     margin: 0;
     line-height: 1.5;
+}
+.kontaktoplysninger a {
+    color: inherit;
+    text-decoration: none;
+    transition: 0.4s;
+}
+.kontaktoplysninger a:hover {
+    color: black;
+    font-weight: 700;
+    font-size: 17px;
+    text-decoration: underline;
 }
 
 .kontakt-bobler {
@@ -536,6 +577,7 @@ font-size: 20px;
     width: 980px;
     margin-left: 205px;
     margin-top: 0px;
+     padding-bottom: 110px;
 }
 
 
@@ -572,6 +614,18 @@ font-size: 20px;
 }
 
 /*KNAP*/
+
+.projekt-navigation {
+    position: fixed;
+    bottom: 0;
+    left: 10.5%;
+    right: 0;
+    height: 85px;
+    background-color: white;
+    z-index: 99;
+    
+}
+
 .tilbage-knap {
     display: inline-block;
     font-family: 'Special Gothic', sans-serif;
@@ -595,12 +649,43 @@ font-size: 20px;
    font-size: 16px ;
 }
 
-/* SELVPORTRÆTSIDEN*/
-
-.selvportræt .step-2 {
-    margin-top: -275px;
+.naeste-knap {
+    display: inline-block;
+    font-family: 'Special Gothic', sans-serif;
+    font-size: 12px;
+    font-weight: 100;
+    background: white;
+    border: 2px solid black;
+    padding: 6px 10px;
+    color: black;
+    position: fixed;
+    bottom: 30px;
+    right: 150px;
+    z-index: 100;
+    text-decoration: none;
+    transition: 0.2s;
 }
 
+.naeste-knap:hover {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+
+/* SELVPORTRÆTSIDEN*/
+
+.selvportræt {
+    grid-template-rows: min-content 1fr;
+    row-gap: 0;
+}
+
+.selvportræt .step-2 {
+    margin-top: 0;
+}
+
+.selvportræt .step-2 h3 {
+    margin-top: 40px;
+}
 
 .step-3 img {
 width: 450px;
@@ -628,6 +713,8 @@ margin-top: 6px;
     margin-top: -250px;
     
 }
+
+
 
 
 
@@ -786,11 +873,24 @@ hr {
     font-size: clamp(15px, 2.3vw, 23px);
 }
 
+/* PROJEKTNAVIGATION – IPAD */
+
+.projekt-navigation {
+    left: 6%;
+    height: 75px;
+}
+
 .tilbage-knap {
     margin-left: 0;
     top: auto;
     bottom: 20px;
     left: 10%;
+}
+
+.naeste-knap {
+    top: auto;
+    bottom: 20px;
+    right: 10%;
 }
 
 body {
@@ -804,6 +904,7 @@ body {
     padding-top: 30px;
     padding-right: 3%;
     padding-bottom: 30px;
+    pointer-events: none;
 }
 
 
@@ -820,6 +921,7 @@ body {
     margin-right: 30%;
     margin-top: clamp(50px, 8vw, 80px);
     text-align: right;
+    
 }
 
 .forside h1:hover {
@@ -832,6 +934,7 @@ body {
     left: auto;
     right: 12%;
     top: 34vh;
+    bottom: auto;
     font-size: clamp(18px, 2.4vw, 24px);
 }
 
@@ -839,8 +942,10 @@ body {
     left: auto;
     right: 17%;
     top: calc(34vh + 40px);
+    bottom: auto;
     font-size: clamp(18px, 2.4vw, 24px);
 }
+
 
 /* TEKST UNDER OVERSKRIFT */
 
@@ -1094,7 +1199,9 @@ body {
     right: 3%;
     margin-top: 0;
 }
-
+.kontaktoplysninger a {
+    text-decoration: underline;
+}
 
 /* =================================
    FÆLLES PROJEKTSIDER – IPAD
@@ -1130,6 +1237,9 @@ body {
 .projekt-beskrivelse .step-3 img {
     max-width: 100%;
     height: auto;
+}
+.projekt-element a {
+    text-decoration: underline;
 }
 
 
@@ -1236,8 +1346,9 @@ body {
 .logotilportfolio .step-3 {
     margin-top: 0;
 }
-
 }
+
+
 
 
 
@@ -1368,6 +1479,7 @@ hr {
         right: 10%;
         top: 42%;
         font-size: clamp(15px, 4.5vw, 18px);
+        bottom: auto;
     }
 
     .forside h3 {
@@ -1375,6 +1487,7 @@ hr {
         right: 20%;
         top: 45%;
         font-size: clamp(15px, 4.5vw, 18px);
+        bottom: auto;
     }
 
     /* RØD TEKST */
@@ -1420,25 +1533,25 @@ hr {
 /* OM MIG – IPHONE */
 @media screen and (max-width: 600px) {
 
-.om-mig-boks {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    width: 82%;
-    gap: 30px;
-    margin-left: 13%;
-}
+    .om-mig-boks {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        width: 82%;
+        gap: 50px;
+        margin-left: 13%;
+    }
 
-.om-mig-boks > div:nth-child(3) {
-    margin-top: -30px;
-    margin-left: 0px;
-}
+    .om-mig-boks > div:nth-child(3) {
+        margin-top: 0;
+        margin-left: 0px;
+    }
 
-body img.ommig-bobler {
-    width: 26%;
-    max-width: 100px;
-    height: auto;
+    body img.ommig-bobler {
+        width: 26%;
+        max-width: 100px;
+        height: auto;
         margin-top: 100px;
-}
+    }
 
 }
 
@@ -1464,6 +1577,9 @@ body img.projekter-bobler {
     width: 26%;
     max-width: 100px;
     height: auto;
+}
+.projekt-element a {
+    text-decoration: underline;
 }
 
 }
@@ -1548,6 +1664,9 @@ body img.kontakt-bobler {
     max-width: 100px;
     height: auto;
 }
+.kontaktoplysninger a {
+    text-decoration: underline;
+}
 
 }
 
@@ -1560,11 +1679,29 @@ body img.kontakt-bobler {
 /* FÆLLES KNAP – IPHONE */
 @media screen and (max-width: 600px) {
 
-.tilbage-knap {
-    left: 13%;
-    bottom: 20px;
-}
+    .projekt-navigation {
+        left: 10%;
+        height: 65px;
+    }
 
+    .tilbage-knap {
+        left: 13%;
+        bottom: 20px;
+        font-size: 10px;
+    }
+
+    .naeste-knap {
+        right: 5%;
+        bottom: 20px;
+        font-size: 10px;
+    }
+
+    .projekt-footer {
+    padding-right: 5%;
+    padding-bottom: 80px;
+    pointer-events: none;
+        z-index: 98;
+}
 }
 
 
@@ -1684,4 +1821,19 @@ body img.kontakt-bobler {
     margin-top: 0;
 }
 
+}
+
+
+
+
+
+
+
+
+
+@media screen and (min-width: 1025px) {
+    .forside {
+        position: relative;
+        min-height: 900px;
+    }
 }
